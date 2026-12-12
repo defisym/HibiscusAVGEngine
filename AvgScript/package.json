@@ -771,7 +771,7 @@
 		"copy-webpack-plugin": "^14.0.0",
 		"esbuild": "^0.28.1",
 		"eslint": "^8.1.0",
-		"glob": "^7.1.7",
+		"glob": "^14.0.6",
 		"ini": "^3.0.0",
 		"japanese": "^1.1.0",
 		"mocha": "^12.0.0",
